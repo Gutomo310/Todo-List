@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Todo List Modern</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+    <h1>📝 Todo List</h1>
+
+    <div class="input-box">
+        <input type="text" id="todoInput" placeholder="Tambahkan tugas...">
+        <button type="button" onclick="addTodo()">Tambah</button>
+    </div>
+
+    <ul id="todoList"></ul>
+
+    <div class="progress">
+        <p>Progress: <span id="progressText">0%</span></p>
+        <div class="bar">
+            <div class="bar-fill" id="barFill"></div>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
